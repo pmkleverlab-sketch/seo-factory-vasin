@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "competitors": [
+    {
+      "name": "Synergy",
+      "homepage_analysis": {
+        "error": "HTTP 403"
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    },
+    {
+      "name": "Distant-college (НСПК)",
+      "homepage_analysis": {
+        "url": "https://distant-college.ru/",
+        "status": 200,
+        "title": "Проверка браузера",
+        "h1": "Проверяем, что вы не робот",
+        "h2_count": 0,
+        "h2_examples": [],
+        "img_count": 0,
+        "links_count": 0,
+        "json_ld_types": [],
+        "word_count": 28
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    },
+    {
+      "name": "NIIDPO",
+      "homepage_analysis": {
+        "url": "https://niidpo.ru/",
+        "status": 200,
+        "title": "Проверка браузера",
+        "h1": "Проверяем, что вы не робот",
+        "h2_count": 0,
+        "h2_examples": [],
+        "img_count": 0,
+        "links_count": 0,
+        "json_ld_types": [],
+        "word_count": 28
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    },
+    {
+      "name": "VuzoPedia SPO",
+      "homepage_analysis": {
+        "error": "HTTP 403"
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    }
+  ]
+}
